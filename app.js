@@ -1,4 +1,0 @@
-const team=[["Sahil", "27620595687"], ["Shahid", "27658224618"], ["Robin", "27824693217"]],d=document.getElementById('pick');
-document.querySelectorAll('button[data-s]').forEach(b=>b.onclick=()=>{document.getElementById('svc').textContent=b.dataset.s;
-document.getElementById('links').replaceChildren(...team.map(([n,num])=>{const a=document.createElement('a');a.href='https://wa.me/'+num+'?text='+encodeURIComponent("Hi "+n+", I'd like to enquire about "+b.dataset.s+".");a.target='_blank';a.rel='noopener';a.textContent='Chat with '+n;return a}));d.showModal()});
-document.getElementById('close').onclick=()=>d.close();
